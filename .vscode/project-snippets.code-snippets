@@ -1,0 +1,16 @@
+{
+    "Create JUnit Test Method": {
+        "scope": "java",
+        "prefix": "jtest",
+        "body": [
+            "@Test",
+            "public void test${1:MethodName}() {",
+            "\t// Arrange",
+            "\t${2:Calculator calc = new Calculator();}",
+            "\t// Act & Assert",
+            "\tassertEquals(${3:expected}, ${4:actual});",
+            "}"
+        ],
+        "description": "Создает шаблон модульного теста JUnit"
+    }
+}

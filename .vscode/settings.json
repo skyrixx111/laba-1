@@ -1,0 +1,15 @@
+{
+    "files.autoSave": "onFocusChange",
+    "editor.fontFamily": "'Consolas', 'Courier New', monospace",
+    "editor.fontSize": 16,
+    "workbench.colorTheme": "Dark Modern",
+    "editor.defaultFormatter": "redhat.java",
+    "editor.formatOnSave": true,
+    "editor.tokenColorCustomizations": {
+        "comments": "#6A9955",
+        "strings": "#CE9178",
+        "keywords": "#569CD6",
+        "functions": "#DCDCAA",
+        "variables": "#9CDCFE"
+    }
+}

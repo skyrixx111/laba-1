@@ -1,0 +1,18 @@
+public class Calculator {
+    // TODO: добавить проверку деления на ноль
+    public int add(int a, int b) {
+        return a + b;
+    }
+@Test
+public void test() {
+    // Arrange
+    Calculator calc = new Calculator();
+    // Act & Assert
+    assertEquals(expected, actual);
+}
+    public static void main(String[] args) {
+        Calculator calc = new Calculator();
+        String message = "Результат сложения: ";
+        System.out.println(message + calc.add(5, 7));
+    }
+}
